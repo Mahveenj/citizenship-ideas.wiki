@@ -4,14 +4,20 @@ Perhaps you are lying in the same category of applicants who are applying for [c
 
 Here I am sharing a basic guideline to help everyone looking for the same. 
 
-Step1-There are a number of countries that allow foreigners to accommodate like a national via an open “right of soil”. Check your birth country to see whether the authorities are granting residencies to such candidates or not.
+Step1-
+There are a number of countries that allow foreigners to accommodate like a national via an open “right of soil”. Check your birth country to see whether the authorities are granting residencies to such candidates or not.
 
-Step2-Although you were born there, spend some time to understand the immigration laws, as you can’t pack up and relocate immediately to live like a native; unless you don’t undergo the complete legal process to obtain this right. 
+Step2-
+Although you were born there, spend some time to understand the immigration laws, as you can’t pack up and relocate immediately to live like a native; unless you don’t undergo the complete legal process to obtain this right. 
 
-Step3-In case, your birth place is practicing this unrestricted right of soil to grant legal living rights, work with legal authorities to understand the application process. How you can initiate the process of obtaining the passport of your birthplace.
+Step3-
+In case, your birth place is practicing this unrestricted right of soil to grant legal living rights, work with legal authorities to understand the application process. How you can initiate the process of obtaining the passport of your birthplace.
 
-Step4-Contact with state’s embassy office located in the current country; where you are living as a national resident. Officials will ask you to show the valid original and certified copy of birth certificate as an evidence to display your eligibility to avail the option. 
+Step4-
+Contact with state’s embassy office located in the current country; where you are living as a national resident. Officials will ask you to show the valid original and certified copy of birth certificate as an evidence to display your eligibility to avail the option. 
 
-Step5-Thorougly read the  laws of both the territories; the country you are living currently and your birth place you wish to live as a legal inhabitant. This is extremely important, as few of the countries don’t allow and asked the candidate to cancel their existing residency first before granting a passport and national id. 
+Step5-
+Thorougly read the [EU citizenship]( http://www.savoryandpartners.com/citizenship-investment-programs/europe/) laws of both the territories; the country you are living currently and your birth place you wish to live as a legal inhabitant. This is extremely important, as few of the countries don’t allow and asked the candidate to cancel their existing residency first before granting a passport and national id. 
 
-Summary: Irrespective of the continent you live, these are a few common steps; you should follow to avail the dual nationality through birthplace. 
+Summary: 
+Irrespective of the continent you live, these are a few common steps; you should follow to avail the dual nationality through birthplace. 
